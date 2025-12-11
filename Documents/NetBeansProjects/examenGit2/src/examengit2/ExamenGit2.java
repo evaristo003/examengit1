@@ -8,23 +8,37 @@ package examengit2;
  *
  * @author Evaristo
  */
-public class ExamenGit2 {
+public class ExamenGit2  {
 
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String[] args) {
-        // TODO code application logic here
-        // atributos de la clase sintonizador;
+     // atributos de la clase sintonizador;
 	double frecuencia;  
 
 	// constructores  
-        ExamenGit2(){ 
+   ExamenGit2(){  // constructores  
         frecuencia=80;
     }
-    ExamenGit2( double frecuencia){
+    Examenit2( double frecuencia){
         this.frecuencia=frecuencia;
     }
+      // ahora vamos a crear los metodos de la clase
+    // lo que es capas de hacer, en este caso es subir o bajar la frecuencia 0,5Mhz
     
-}
+	double up(){
+
+       if (frecuencia == 108){
+           frecuencia = 80;
+       }else{ frecuencia = frecuencia + 0.5;}
+        return(frecuencia);
+    }
+
+    double down(){
+    if (frecuencia == 80){
+        frecuencia = 108;
+    }else{ frecuencia = frecuencia - 0.5;}
+    return(frecuencia);
+    }  
+        
+    }
+    
+
 
